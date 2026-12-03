@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AISentri · Know your AI. Guard your data.</title>
+  <meta name="description" content="AISentri shows which AI tools your people use, keeps API keys, customer data and confidential documents out of them, and gives you the evidence for ISO/IEC 42001, the EU AI Act and India's DPDP Act. Book a 30-minute demo.">
+  <meta name="theme-color" content="#0b1440">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AISentri · Know your AI. Guard your data.">
+  <meta property="og:description" content="See which AI tools your team uses and keep sensitive data out of them. Book a 30-minute demo.">
+  <meta property="og:image" content="img/overview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/boot.js"></script>
+  <script type="module" src="js/home.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="AISentri home">
+      <img src="img/logo.svg" alt="" width="34" height="34">
+      <span class="wordmark" aria-hidden="true"><span class="ai">AI</span><span class="sentri">Sentri</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#product">Product</a>
+      <a href="#how">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#editions">Editions</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn primary" href="#demo">Book a demo</a>
+    </nav>
+    <a class="btn primary header-cta" href="#demo">Book a demo</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============================================================ hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">AI usage monitoring and data protection</p>
+        <h1 id="hero-title">Know which AI tools your team uses. <span class="hl">Keep sensitive data out of them.</span></h1>
+        <p class="lead">AISentri shows every AI tool in use on your Windows PCs and in the browser. It catches API keys, passwords and customer data before they reach an AI chat, cleans them out or blocks them, and keeps the evidence your auditors ask for.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#demo"><span>Book a <span data-minutes>30</span>-minute demo</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn on-dark" href="#how">See how it works</a>
+        </div>
+        <ul class="hero-note" aria-label="What AISentri never records">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.6 3.4 8.4 8 9 4.6-.6 8-4.4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>No keystrokes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.6 3.4 8.4 8 9 4.6-.6 8-4.4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>No screenshots</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.6 3.4 8.4 8 9 4.6-.6 8-4.4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>No prompt text</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="window">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AISentri · Overview</span></div>
+          <img src="img/overview.jpg" width="2000" height="1250" alt="The AISentri overview: AI time per tool, shadow AI, people using AI and sensitive data stopped, for a sample company." fetchpriority="high">
+        </figure>
+
+        <div class="composer" id="composer" role="img" aria-label="Example: a prompt pasted into an AI chat. AISentri swapped the database connection string and the AWS key for the placeholders DB_CONNECTION_1 and AWS_KEY_1, and let the rest through.">
+          <div class="composer-head" aria-hidden="true"><span class="dot"></span>Pasted into an AI chat</div>
+          <div class="composer-body" aria-hidden="true">
+            <p>Why does the nightly import fail?</p>
+            <p><code>db = <span class="secret"><span class="raw">postgres://admin:Winter2026!@10.0.4.12:5432/billing</span><span class="ph">[DB_CONNECTION_1]</span></span></code></p>
+            <p><code>aws_access_key_id = <span class="secret"><span class="raw">AKIAIOSFODNN7EXAMPLE</span><span class="ph">[AWS_KEY_1]</span></span></code></p>
+          </div>
+          <div class="composer-foot" aria-hidden="true">
+            <span>Checked by AISentri as it was pasted</span>
+            <span class="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span>
+          </div>
+        </div>
+
+        <div class="toast" id="toast" aria-hidden="true">
+          <img src="img/logo.svg" alt="" width="28" height="28">
+          <div>
+            <strong>Cleaned 2 items before they reached ChatGPT</strong>
+            <span>A database connection string and an AWS key became placeholders. The rest of the paste went through.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ tools -->
+  <section class="tools" aria-label="AI tools AISentri recognizes">
+    <div class="wrap">
+      <p><strong>Recognizes 81 AI tools</strong> in the browser, on the desktop and in the terminal</p>
+      <ul class="tool-list">
+        <li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Microsoft Copilot</li><li>Perplexity</li><li>DeepSeek</li>
+        <li>Grok</li><li>Le Chat</li><li>Meta AI</li><li>Cursor</li><li>Windsurf</li><li>Claude Code</li><li>OpenAI Codex</li>
+        <li>Gemini CLI</li><li>GitHub Copilot</li><li>Lovable</li><li>Midjourney</li><li>ElevenLabs</li><li>NotebookLM</li>
+        <li>Ollama</li><li>LM Studio</li><li class="more">and 60 more</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================ why -->
+  <section class="section soft" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Why it matters</p>
+        <h2 id="why-title">Your people already use AI at work. The hard part is seeing where.</h2>
+        <p class="lead">It isn't about stopping AI. It's knowing which tools are in use, keeping what shouldn't leave out of them, and being able to show that you do.</p>
+      </div>
+      <ul class="cards3">
+        <li class="card">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span>
+          <h3>Tools nobody approved</h3>
+          <p>People reach for whichever AI tool helps today. Without a list of what's in use, there's nothing to approve, review or turn down.</p>
+        </li>
+        <li class="card">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 9-9M16 7l2 2M14 9l2 2"/></svg></span>
+          <h3>One paste away</h3>
+          <p>A stack trace with a database password, a customer list, a draft contract: all of it fits in a prompt box, and once it's sent it's on someone else's servers.</p>
+        </li>
+        <li class="card">
+          <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></span>
+          <h3>Questions you have to answer</h3>
+          <p>Customers, auditors and rules such as ISO/IEC 42001, the EU AI Act and India's DPDP Act ask which AI you use and how you protect data in it.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================ product -->
+  <section class="section" id="product" aria-labelledby="product-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Product</p>
+        <h2 id="product-title">See it. Protect it. Prove it.</h2>
+        <p class="lead">An agent on each Windows PC and a browser guard for Chrome and Edge report to a dashboard on your own server.</p>
+      </div>
+
+      <article class="feature" id="see">
+        <div class="feature-copy">
+          <p class="eyebrow">See</p>
+          <h3>Every AI tool, every team, in one view</h3>
+          <p>Time per tool across web apps, desktop apps and AI agents in the terminal, from Claude Code to Codex and Gemini CLI. Shadow AI shows up the day it starts.</p>
+          <ul class="checks">
+            <li><strong>Approved, under review, unapproved or blocked</strong> for each tool, with exceptions for one team or one person</li>
+            <li><strong>Access requests</strong> from the tray or the blocked-tool screen, each with a suggested answer and its reasons</li>
+            <li><strong>AI agents and MCP servers</strong> found on each PC, with what they can reach and a risk level</li>
+            <li><strong>Token spend and idle licenses</strong>, with monthly budgets for the company or a team</li>
+          </ul>
+        </div>
+        <button class="shot" type="button" data-full="img/overview.jpg" data-caption="Overview: AI time per tool, shadow AI and sensitive data stopped (sample company)">
+          <span class="window">
+            <span class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AISentri · Overview</span></span>
+            <img src="img/overview.jpg" width="2000" height="1250" loading="lazy" alt="Overview page with AI time per tool, shadow AI share and people using AI.">
+          </span>
+          <span class="visually-hidden">Enlarge screenshot</span>
+        </button>
+      </article>
+
+      <article class="feature flip" id="protect">
+        <div class="feature-copy">
+          <p class="eyebrow">Protect</p>
+          <h3>Sensitive data stays out of AI chats</h3>
+          <p>20 checks look for what shouldn't leave: API keys, private keys, passwords, database connection strings, card numbers, IBANs, Aadhaar, PAN and SSN numbers, lists of emails or phone numbers, and source code. You choose what happens: log, warn, redact or block.</p>
+          <ul class="checks">
+            <li><strong>Redact instead of block.</strong> Secrets become placeholders like <span class="tag">[AWS_KEY_1]</span>, so people keep working</li>
+            <li><strong>Browser guard</strong> for Chrome and Edge checks typed prompts, pastes and file uploads</li>
+            <li><strong>Confidential documents</strong> are recognized from fingerprints. Their text is never stored</li>
+            <li><strong>Team rules</strong> that can only be stricter than the company's, and an <strong>emergency switch</strong> that blocks chosen tools everywhere within a minute</li>
+          </ul>
+        </div>
+        <button class="shot" type="button" data-full="img/alerts.jpg" data-caption="Data protection: every stopped or flagged paste, prompt and upload, with the reason (sample company)">
+          <span class="window">
+            <span class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AISentri · Data protection</span></span>
+            <img src="img/alerts.jpg" width="2000" height="1250" loading="lazy" alt="Data protection alerts: what was found, what happened and the rule that matched.">
+          </span>
+          <span class="visually-hidden">Enlarge screenshot</span>
+        </button>
+      </article>
+
+      <article class="feature" id="prove">
+        <div class="feature-copy">
+          <p class="eyebrow">Prove</p>
+          <h3>Evidence for auditors, not just charts</h3>
+          <p>The Compliance page checks what AISentri records against ISO/IEC 42001, the EU AI Act and India's DPDP Act 2023, and links every point to its evidence.</p>
+          <ul class="checks">
+            <li><strong>Evidence pack</strong> as a .zip: the checks, AI tools with their register entries, alerts, incidents and the audit log</li>
+            <li><strong>Tamper-evident audit log</strong>, with checkpoints you keep outside AISentri</li>
+            <li><strong>Incidents with playbooks</strong>, opened automatically if you want</li>
+            <li><strong>Export or erase</strong> one person's data on request, and a <strong>SIEM feed</strong> for Splunk, Microsoft Sentinel or Elastic</li>
+          </ul>
+          <p class="fineprint">A starting point for an audit, not legal advice or a certification.</p>
+        </div>
+        <button class="shot" type="button" data-full="img/compliance.jpg" data-caption="Compliance: checks against ISO/IEC 42001, the EU AI Act and the DPDP Act, with evidence (sample company)">
+          <span class="window">
+            <span class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AISentri · Compliance</span></span>
+            <img src="img/compliance.jpg" width="2000" height="1250" loading="lazy" alt="Compliance page with checks marked in place, partly or gap, and the evidence for each.">
+          </span>
+          <span class="visually-hidden">Enlarge screenshot</span>
+        </button>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================================ closer look -->
+  <section class="section soft" id="closer" aria-labelledby="closer-title">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">A closer look</p>
+        <h2 id="closer-title">Built for the work after the dashboard</h2>
+        <p class="lead">Change rules safely, answer requests quickly, know what your AI agents can reach and keep spend in check.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Product areas">
+        <button type="button" role="tab" id="tab-impact" aria-controls="panel-impact" aria-selected="true">Rule impact</button>
+        <button type="button" role="tab" id="tab-agents" aria-controls="panel-agents" aria-selected="false" tabindex="-1">AI agents</button>
+        <button type="button" role="tab" id="tab-requests" aria-controls="panel-requests" aria-selected="false" tabindex="-1">Access requests</button>
+        <button type="button" role="tab" id="tab-cost" aria-controls="panel-cost" aria-selected="false" tabindex="-1">Cost and budgets</button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-impact" aria-labelledby="tab-impact" tabindex="0">
+        <div>
+          <h3>Preview a rule change before you save it</h3>
+          <p>Preview impact replays the last 30 or 90 days of alerts with the proposed rules: how many would have ended differently, for how many people, and which tools and checks are behind it.</p>
+          <ul class="checks">
+            <li>Every change is kept in <strong>Policy history</strong>, in plain words</li>
+            <li><strong>Put back</strong> an earlier version as a new one, so it can be undone too</li>
+          </ul>
+        </div>
+        <button class="shot" type="button" data-full="img/impact.jpg" data-caption="Rule impact preview: what a stricter rule would have changed over the last 30 days (sample company)">
+          <span class="window">
+            <span class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AISentri · Policies</span></span>
+            <img src="img/impact.jpg" width="2000" height="1250" loading="lazy" alt="Impact preview showing how many past alerts would have been blocked instead of warned.">
+          </span>
+          <span class="visually-hidden">Enlarge screenshot</span>
+        </button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-agents" aria-labelledby="tab-agents" tabindex="0" hidden>
+        <div>
+          <h3>Know what your AI agents can reach</h3>
+          <p>The agent reads the MCP settings of Claude Desktop, Claude Code, Cursor, VS Code, Windsurf and more, and reports what each server can reach: commands, files, databases, cloud, mail and payments.</p>
+          <ul class="checks">
+            <li>Flags agent settings that skip safety checks, such as permission prompts turned off</li>
+            <li>Mark servers <strong>allowed</strong> or <strong>not allowed</strong>; people get a reminder to remove the rest</li>
+            <li>Arguments, keys and folder names never leave the PC</li>
+          </ul>
+        </div>
+        <button class="shot" type="button" data-full="img/agents.jpg" data-caption="AI agents and MCP servers found on each PC, with risk levels (sample company)">
+          <span class="window">
+            <span class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AISentri · AI agents</span></span>
+            <img src="img/agents.jpg" width="2000" height="1250" loading="lazy" alt="AI agents page listing MCP servers, what they can reach and their risk level.">
+          </span>
+          <span class="visually-hidden">Enlarge screenshot</span>
+        </button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-requests" aria-labelledby="tab-requests" tabindex="0" hidden>
+        <div>
+          <h3>Answer access requests with the facts in front of you</h3>
+          <p>Each request comes with a suggestion and its reasons: the tool's data agreement and risk tier, recent alerts, and approved tools that do the same job. Nothing is decided automatically.</p>
+          <ul class="checks">
+            <li>Approve for one person, a team or everyone, with a time limit</li>
+            <li>People hear back on their PC within about five minutes</li>
+          </ul>
+        </div>
+        <button class="shot" type="button" data-full="img/requests.jpg" data-caption="Access requests with a suggested answer and its reasons (sample company)">
+          <span class="window">
+            <span class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AISentri · Access requests</span></span>
+            <img src="img/requests.jpg" width="2000" height="1250" loading="lazy" alt="Access requests inbox with advice for each request.">
+          </span>
+          <span class="visually-hidden">Enlarge screenshot</span>
+        </button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-cost" aria-labelledby="tab-cost" tabindex="0" hidden>
+        <div>
+          <h3>See what AI costs, and where it's heading</h3>
+          <p>Exact token counts from Claude Code and Codex logs, estimates for chat tools, and license seats against the people actually using them.</p>
+          <ul class="checks">
+            <li>Monthly budgets for the company or a team, with a forecast to month end</li>
+            <li>The bell warns when a budget is heading over</li>
+          </ul>
+        </div>
+        <button class="shot" type="button" data-full="img/cost.jpg" data-caption="Cost: API spend, licenses and budgets with a month-end forecast (sample company)">
+          <span class="window">
+            <span class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AISentri · Cost</span></span>
+            <img src="img/cost.jpg" width="2000" height="1250" loading="lazy" alt="Cost page with budgets, spend so far and a forecast to the end of the month.">
+          </span>
+          <span class="visually-hidden">Enlarge screenshot</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ how it works -->
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Runs on infrastructure you control</h2>
+        <p class="lead">Your PCs report to a server you run. The kind of data found and a one-way fingerprint travel; the text itself never leaves the PC.</p>
+      </div>
+
+      <div class="flow" role="group" aria-label="How AISentri fits together">
+        <div class="flow-col">
+          <p class="flow-label">On each PC</p>
+          <div class="node">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+            <strong>Windows agent</strong>
+            <span>AI time per tool, clipboard checks, tool rules</span>
+          </div>
+          <div class="node">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>
+            <strong>Browser guard</strong>
+            <span>Typed prompts, pastes and uploads on AI sites</span>
+          </div>
+        </div>
+        <div class="flow-link" aria-hidden="true">
+          <span class="arrow">Counts, kinds of data, fingerprints</span>
+          <span class="arrow back">Rules, within a minute</span>
+        </div>
+        <div class="flow-col">
+          <p class="flow-label">Your server</p>
+          <div class="node hub">
+            <img src="img/logo.svg" alt="" width="34" height="34">
+            <strong>AISentri server</strong>
+            <span>One Python service with its dashboard. SQLite to start, PostgreSQL as you grow</span>
+          </div>
+        </div>
+        <div class="flow-link" aria-hidden="true">
+          <span class="arrow">Alerts and reports</span>
+        </div>
+        <div class="flow-col">
+          <p class="flow-label">Your team</p>
+          <div class="node">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+            <strong>Dashboard</strong>
+            <span>For admins, analysts and viewers</span>
+          </div>
+          <div class="node">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>
+            <strong>Slack or Teams</strong>
+            <span>Alerts and a weekly digest</span>
+          </div>
+          <div class="node">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+            <strong>Your SIEM</strong>
+            <span>Splunk, Microsoft Sentinel or Elastic</span>
+          </div>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <h3>Run the server</h3>
+          <p>One service with its dashboard, behind HTTPS. Start on SQLite and move to PostgreSQL when you grow.</p>
+        </li>
+        <li>
+          <h3>Roll out the agent</h3>
+          <p>Push it with Intune, Group Policy or your usual tool, and enroll PCs with one code. Add the browser guard to Chrome and Edge.</p>
+        </li>
+        <li>
+          <h3>Choose your rules</h3>
+          <p>Approve or block tools and pick log, warn, redact or block for each kind of data, or start from an industry template.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============================================================ privacy -->
+  <section class="section soft" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Privacy</p>
+        <h2 id="privacy-title">Clear about what it records</h2>
+        <p class="lead">AISentri watches AI use, not people's screens. You can tell everyone exactly what's recorded, and the tray icon shows them too.</p>
+      </div>
+      <div class="privacy-grid">
+        <div class="card yes">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 5-5.5"/></svg>What AISentri records</h3>
+          <ul class="plain">
+            <li>Which AI tools are used, and for how long</li>
+            <li>Total active time per hour, as a number only</li>
+            <li>The kind of sensitive data found, how much, and a one-way fingerprint</li>
+            <li>AI apps, editor extensions and MCP servers installed: names and versions</li>
+          </ul>
+        </div>
+        <div class="card no">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></svg>What it never records</h3>
+          <ul class="plain">
+            <li>Keystrokes</li>
+            <li>Screenshots</li>
+            <li>Prompt or response text</li>
+            <li>Activity in apps that aren't AI tools</li>
+            <li>Window titles, which are hashed unless an admin turns them on</li>
+          </ul>
+        </div>
+      </div>
+      <ul class="privacy-notes">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>A tray icon shows people what's tracked, their AI time today and your notice.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>Your policy can let people pause it.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>Export or erase one person's data when they ask, under the DPDP Act or the GDPR.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================ editions -->
+  <section class="section" id="editions" aria-labelledby="editions-title">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">Editions</p>
+        <h2 id="editions-title">For a whole company, or for one PC</h2>
+        <p class="lead">Both run the same server code and dashboard.</p>
+      </div>
+      <div class="editions">
+        <article class="card edition featured">
+          <p class="kicker">Team</p>
+          <h3>AISentri for organizations</h3>
+          <p>For IT and security teams that need to see and govern AI use across the company.</p>
+          <ul class="checks">
+            <li>Server and dashboard on your infrastructure</li>
+            <li>Windows agent for every PC, rolled out with your usual tools</li>
+            <li>Browser guard for Chrome and Edge</li>
+            <li>Roles for admins, analysts and viewers</li>
+            <li>Team rules, access requests, compliance evidence and a SIEM feed</li>
+          </ul>
+          <a class="btn primary" href="#demo">Book a demo</a>
+        </article>
+        <article class="card edition">
+          <p class="kicker">Personal</p>
+          <h3>AISentri desktop app</h3>
+          <p>The whole product in one Windows app, for one person on one PC.</p>
+          <ul class="checks">
+            <li>Server, agent and dashboard in one app, with nothing to set up</li>
+            <li>Nothing is monitored until you click Start AISentri</li>
+            <li>Everything stays on the PC; download or erase it any time</li>
+            <li>My AI week, goals and a personal AI budget</li>
+            <li>A sample company to explore, kept apart from your own data</li>
+          </ul>
+          <a class="btn ghost" href="#demo" data-topic="desktop">Ask about the desktop app</a>
+        </article>
+      </div>
+      <p class="editions-note">Ask us about pricing on the call.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================ FAQ -->
+  <section class="section soft" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Questions people ask</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Does AISentri read what people type into AI tools?</summary>
+          <div><p>No. The desktop agent never records keystrokes, screenshots or prompt text. The browser guard checks a prompt inside the browser as it's sent and reports only the kind of data found and a one-way fingerprint, never the text.</p></div>
+        </details>
+        <details>
+          <summary>Which AI tools does it recognize?</summary>
+          <div><p>81 tools: web apps such as ChatGPT, Claude, Gemini and Copilot, desktop and Store apps, installed web apps, local model apps such as Ollama and LM Studio, and AI agents running in a terminal, such as Claude Code, Codex, Gemini CLI and Aider.</p></div>
+        </details>
+        <details>
+          <summary>What happens when someone pastes an API key into an AI chat?</summary>
+          <div><p>Whatever your rules say: log it, warn the person, redact it or block it. With redact, the key becomes a placeholder like <span class="tag">[AWS_KEY_1]</span> and the rest of the paste goes through. You get an alert with the reason, never the key itself.</p></div>
+        </details>
+        <details>
+          <summary>Where does our data live?</summary>
+          <div><p>On a server you run, in your own database: SQLite to start, PostgreSQL for larger installs. The personal desktop app keeps everything on the PC.</p></div>
+        </details>
+        <details>
+          <summary>How is it rolled out?</summary>
+          <div><p>Run the server, then deploy the agent with Intune, Group Policy or any software distribution tool and enroll PCs with a multi-use code. The browser guard is an extension for Chrome and Edge.</p></div>
+        </details>
+        <details>
+          <summary>Does it cover Copilot in Word or Gemini in Gmail?</summary>
+          <div><p>No. AI features inside other products run in that product's window, so a desktop agent can't tell them apart from normal use. AISentri covers AI tools in their own apps, sites and terminals.</p></div>
+        </details>
+        <details>
+          <summary>Can people see what's recorded about them?</summary>
+          <div><p>Yes. The tray icon shows what's being tracked, their AI time today and your organization's notice. Admins can export everything recorded about a person, or erase it, when they ask.</p></div>
+        </details>
+        <details>
+          <summary>Is the compliance report a certification?</summary>
+          <div><p>No. It checks what AISentri records against ISO/IEC 42001, the EU AI Act and the DPDP Act and shows the evidence for each point. It's a starting point for an audit, not legal advice or a certification.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ demo booking -->
+  <section class="section demo" id="demo" aria-labelledby="demo-title">
+    <div class="wrap demo-grid">
+      <div class="demo-intro">
+        <p class="eyebrow">Book a demo</p>
+        <h2 id="demo-title">See AISentri on your own questions</h2>
+        <p class="lead">A <span data-minutes>30</span>-minute video call. Pick a time that suits you; times are shown in your time zone.</p>
+        <ul class="checks">
+          <li>A live walk-through on a sample company of 25 people and 100 days of AI use</li>
+          <li>Your questions on rollout, privacy and compliance</li>
+          <li>Whether the team edition or the desktop app fits you</li>
+        </ul>
+        <p class="alt" data-contact-line hidden>Prefer email? Write to <a data-contact href="#"></a>.</p>
+      </div>
+
+      <div class="booker" id="booker">
+        <ol class="booker-steps" aria-label="Booking steps">
+          <li data-step="time" aria-current="step">1. Time</li>
+          <li data-step="details">2. Your details</li>
+          <li data-step="done">3. Confirmed</li>
+        </ol>
+
+        <div data-panel="time">
+          <div id="time-msg"></div>
+          <div id="picker">
+            <div class="skeleton" role="status" aria-label="Loading open times"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="booker-actions" id="time-actions" hidden>
+            <button class="btn primary" type="button" id="to-details" disabled>Continue</button>
+            <span class="hint" id="pick-hint">Choose a day and a time.</span>
+          </div>
+          <noscript><p class="notice warn">Booking needs JavaScript. Turn it on to see the open times.</p></noscript>
+        </div>
+
+        <form data-panel="details" id="details" hidden>
+          <h3 class="visually-hidden" id="details-title" tabindex="-1">Your details</h3>
+          <div class="picked">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            <span id="picked-text"></span>
+            <button type="button" class="link-btn" id="change-time">Change</button>
+          </div>
+          <div id="form-msg"></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80">
+            </div>
+            <div class="field">
+              <label for="f-email">Work email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200">
+            </div>
+            <div class="field">
+              <label for="f-company">Company</label>
+              <input id="f-company" name="company" type="text" autocomplete="organization" required maxlength="120">
+            </div>
+            <div class="field">
+              <label for="f-role">Role <span class="opt">(optional)</span></label>
+              <input id="f-role" name="role" type="text" autocomplete="organization-title" maxlength="80">
+            </div>
+            <div class="field full">
+              <label for="f-size">Size of your organization</label>
+              <select id="f-size" name="team_size" required>
+                <option value="">Choose…</option>
+              </select>
+            </div>
+            <fieldset class="field full">
+              <legend class="field-label">What would you like to see? <span class="opt">(optional)</span></legend>
+              <div class="topics" id="topics"></div>
+            </fieldset>
+            <div class="field full">
+              <label for="f-notes">Anything we should know? <span class="opt">(optional)</span></label>
+              <textarea id="f-notes" name="notes" maxlength="1000"></textarea>
+            </div>
+            <div class="hp" aria-hidden="true">
+              <label for="f-website">Leave this empty</label>
+              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+          </div>
+          <div class="form-foot">
+            <button type="submit" class="btn primary" id="submit">Book the demo</button>
+            <p class="fine" id="privacy-line">We use these details only to arrange the demo.</p>
+          </div>
+        </form>
+
+        <div data-panel="done" id="done" hidden></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand on-light" href="./" aria-label="AISentri home">
+        <img src="img/logo.svg" alt="" width="34" height="34">
+        <span class="wordmark" aria-hidden="true"><span class="ai">AI</span><span class="sentri">Sentri</span></span>
+      </a>
+      <p class="tagline">Know your AI. Guard your data.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#product">Product</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#privacy">Privacy</a></li>
+      <li><a href="#editions">Editions</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#demo">Book a demo</a></li>
+      <li data-contact-line hidden><a data-contact href="#"></a></li>
+    </ul>
+    <p class="legal">© <span data-year>2026</span> AISentri. Screenshots show a sample company with made-up people.</p>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot">
+  <button class="close" type="button" aria-label="Close" data-close>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <img alt="">
+  <p></p>
+</dialog>
+</body>
+</html>

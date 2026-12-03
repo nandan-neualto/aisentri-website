@@ -1,0 +1,12 @@
+# Local only: settings with the admin key, and booking databases
+dev.env
+.env
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
